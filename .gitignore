@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+runs/
+*.tmp
+.resume.pth
+*.mp4
+*.avi
+.DS_Store
+Thumbs.db

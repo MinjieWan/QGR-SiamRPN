@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qgr-siamrpn"
+version = "1.0.0"
+description = "QGR-SiamRPN: Siamese Region Proposal Network with Quality-Guided Reacquisition for Infrared UAV Tracking"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+dependencies = [
+    "numpy>=1.21",
+    "opencv-python>=4.5",
+    "torch>=1.7.1",
+    "torchvision>=0.8.2",
+    "tqdm>=4.60",
+]
+
+[tool.setuptools.packages.find]
+include = ["qgr_siamrpn*"]
