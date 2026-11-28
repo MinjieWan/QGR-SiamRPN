@@ -25,21 +25,21 @@ All metrics follow the strict one-pass evaluation (OPE) protocol in the paper:
 ### In-Domain Test Performance
 
 | Dataset | Split | AUC (%) | P20 (%) | SLR (%) | FPS |
-|---|---|---:|---:|---:|---:|
+|---|---|:---:|:---:|:---:|:---:|
 | Anti-UAV410 | Test (120 seqs) | 61.23 | 82.23 | 17.60 | 100.53 |
 | CST-AntiUAV | Test (60 seqs) | 42.31 | 58.20 | 42.49 | 69.07 |
 
 ### Validation Performance
 
 | Dataset | Split | AUC (%) | P20 (%) | SLR (%) | FPS |
-|---|---|---:|---:|---:|---:|
+|---|---|:---:|:---:|:---:|:---:|
 | Anti-UAV410 | Val (90 seqs) | 64.69 | 85.66 | 14.51 | 105.02 |
 | CST-AntiUAV | Val (40 seqs) | 44.61 | 61.29 | 39.05 | 85.73 |
 
 ### Cross-Dataset Generalization
 
 | Train Source → Test Target | AUC (%) | P20 (%) | SLR (%) | FPS |
-|---|---:|---:|---:|---:|
+|---|:---:|:---:|:---:|:---:|
 | Anti-UAV410 → CST-AntiUAV (Test) | 31.75 | 50.88 | 49.59 | 80.57 |
 | CST-AntiUAV → Anti-UAV410 (Test) | 48.52 | 73.27 | 26.68 | 80.54 |
 
@@ -48,7 +48,7 @@ All metrics follow the strict one-pass evaluation (OPE) protocol in the paper:
 ## Pretrained Checkpoints
 
 | Checkpoint | Training Dataset | Best Val Epoch (Stage-2) | Size |
-|---|---|---:|---:|
+|---|---|:---:|:---:|
 | [`checkpoints/qgr_siamrpn_antiuav410.pth`](checkpoints/qgr_siamrpn_antiuav410.pth) | Anti-UAV410 (`train`) | 10 / 10 | 17.45 MB |
 | [`checkpoints/qgr_siamrpn_cst_antiuav.pth`](checkpoints/qgr_siamrpn_cst_antiuav.pth) | CST-AntiUAV (`train`) | 2 / 10 | 17.45 MB |
 
