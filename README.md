@@ -47,10 +47,10 @@ All metrics follow the strict one-pass evaluation (OPE) protocol in the paper:
 
 ## Pretrained Checkpoints
 
-| Checkpoint | Training Dataset | Best Val Epoch (Stage-2) | Size |
-|---|---|:---:|:---:|
-| [`checkpoints/qgr_siamrpn_antiuav410.pth`](checkpoints/qgr_siamrpn_antiuav410.pth) | Anti-UAV410 (`train`) | 10 / 10 | 17.45 MB |
-| [`checkpoints/qgr_siamrpn_cst_antiuav.pth`](checkpoints/qgr_siamrpn_cst_antiuav.pth) | CST-AntiUAV (`train`) | 2 / 10 | 17.45 MB |
+| Checkpoint | Training Dataset | Size |
+|---|---|:---:|
+| [`checkpoints/qgr_siamrpn_antiuav410.pth`](checkpoints/qgr_siamrpn_antiuav410.pth) | Anti-UAV410 (`train`) | 17.45 MB |
+| [`checkpoints/qgr_siamrpn_cst_antiuav.pth`](checkpoints/qgr_siamrpn_cst_antiuav.pth) | CST-AntiUAV (`train`) | 17.45 MB |
 
 ---
 
